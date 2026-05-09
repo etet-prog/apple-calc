@@ -1,0 +1,62 @@
+#parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.calcBack {
+    background: black;
+    width: 55vh;
+    height: 92vh;
+    border-radius: 50px;
+}
+.input {
+    display: flex;
+    font-size: 250%;
+    max-width: 53vh;
+    margin-top: 18%;
+    background: none;
+    margin-left: 5%;
+    border: none;
+    color: white;
+}
+.buttonsPos {
+    margin-top: 8%;
+}
+.buttonStyle {
+    background-color: rgb(41, 40, 40);
+    font-size: xx-large;
+    color:white;
+    height: 12vh;
+    width: 12vh;
+    border-radius: 6vh;
+    border: none;
+    margin-left: 1.3vh;
+    margin-top: 1.3vh;
+}
+.buttonStyle:hover {
+    opacity: 0.8;
+}
+
+.operatorStyle {
+    background-color: orange;
+    font-size: 250%;
+    color: white;
+    height: 12vh;
+    width: 12vh;
+    border-radius: 6vh;
+    border: none;
+    margin-left: 1.3vh;
+    margin-top: 1.3vh;
+}
+.operatorStyle:hover {
+    opacity: 0.8;
+}
+
+.iconStyle {
+    width: 4vh;
+    height: 4vh;
+}
+
+.row {
+    display: flex;
+}

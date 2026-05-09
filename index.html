@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emad Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <div id="parent">
+        <div class="calcBack">
+            <input class="input" disabled value="0">
+            <div class="buttonsPos">
+                <div class="row">
+                    <button id="backspace" class="buttonStyle"> <img src="images/backspace.svg" class="iconStyle"> </button>
+                    <button id="clearButton" class="buttonStyle"> <b> C </b></button>
+                    <button class="buttonStyle" onclick="addChar('%')"> % </button>
+                    <button class="operatorStyle" onclick="addChar('/')"> ÷ </button>
+                </div>
+                <div class="row">
+                    <button class="buttonStyle" onclick="addChar('7')"> <b> 7 </b></button>
+                    <button class="buttonStyle" onclick="addChar('8')"> <b> 8 </b></button>
+                    <button class="buttonStyle" onclick="addChar('9')"> <b> 9 </b></button>
+                    <button class="operatorStyle" onclick="addChar('*')"> × </button>
+                </div>
+                <div class="row">
+                    <button class="buttonStyle" onclick="addChar('4')"> <b> 4</b></button>
+                    <button class="buttonStyle" onclick="addChar('5')"> <b> 5 </b></button>
+                    <button class="buttonStyle" onclick="addChar('6')"> <b> 6 </b></button>
+                    <button class="operatorStyle" onclick="addChar('-')"> − </button>
+                </div>
+                <div class="row">
+                    <button class="buttonStyle" onclick="addChar('1')"> <b> 1</b> </button>
+                    <button class="buttonStyle" onclick="addChar('2')"> <b> 2 </b></button>
+                    <button class="buttonStyle" onclick="addChar('3')"> <b> 3 </b></button>
+                    <button class="operatorStyle" onclick="addChar('+')"> + </button>
+                </div>
+                <div class="row">
+                    <button class="buttonStyle"> +/-</button>
+                    <button class="buttonStyle" onclick="addChar('0')"> <b> 0 </b></button>
+                    <button class="buttonStyle" onclick="addChar('.')"> <b> . </b></button>
+                    <button id="equal" class="operatorStyle">   = </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
